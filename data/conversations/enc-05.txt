@@ -1,0 +1,11 @@
+Doctor: Hi Mrs. Patel. This is your three-month check for diabetes and blood pressure.
+Patient: Yes. My sugars have been okay, I think. I take metformin five hundred milligrams twice a day and lisinopril ten milligrams daily.
+Doctor: Any numbness or tingling in your feet? Any sores that won't heal?
+Patient: No numbness and no sores.
+Doctor: Any vision problems or increased thirst?
+Patient: My vision is fine. No extra thirst.
+Doctor: Your blood pressure today is one thirty-eight over eighty-six. Your A1c result is seven point four, and your LDL cholesterol is one forty-two.
+Patient: Is the cholesterol bad?
+Doctor: It's higher than I'd like, so I'll start atorvastatin, twenty milligrams at bedtime. Continue the metformin and lisinopril the same.
+Patient: Okay. Any allergies I should remind you of?
+Doctor: Your chart says sulfa drugs. I'd also like you to meet with our dietitian for counseling. Let's see you again in three months.

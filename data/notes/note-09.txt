@@ -1,0 +1,5 @@
+Patient: PT-1009 (synthetic). Visit: acute.
+S: 52-year-old with chest pain for 1 hour, sharp, worse with movement. No history of heart disease. No shortness of breath.
+O: ECG normal. Chest wall tender to touch. Troponin negative.
+A: Chest pain, unspecified. Acute coronary syndrome not suspected.
+P: NSAIDs, return if pain changes or worsens.

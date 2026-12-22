@@ -1,0 +1,5 @@
+Patient: PT-1104 (synthetic). Visit: follow-up.
+S: Here for diabetes check.
+O: BP 130/80.
+A: Diabetes.
+P: Continue current medicines.

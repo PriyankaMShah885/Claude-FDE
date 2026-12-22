@@ -1,0 +1,74 @@
+{
+ "note-h1": {
+  "include": [
+   "I10"
+  ],
+  "exclude": [
+   "R07.9",
+   "R06.02",
+   "I25.10"
+  ],
+  "flags": []
+ },
+ "note-h2": {
+  "include": [
+   "R05.9",
+   "R50.9"
+  ],
+  "exclude": [
+   "J18.9"
+  ],
+  "flags": [
+   "chest x-ray result pending"
+  ]
+ },
+ "note-h3": {
+  "include": [
+   "E11.65",
+   "Z79.4"
+  ],
+  "exclude": [
+   "E11.9"
+  ],
+  "flags": []
+ },
+ "note-h4": {
+  "include": [],
+  "exclude": [
+   "E11.9",
+   "E11.65"
+  ],
+  "flags": [
+   "diabetes type not documented",
+   "complications or control status not documented"
+  ]
+ },
+ "note-h5": {
+  "include": [
+   "R05.9",
+   "F17.210"
+  ],
+  "exclude": [
+   "Z87.891"
+  ],
+  "flags": []
+ },
+ "note-h6": {
+  "include": [
+   "S93.401A"
+  ],
+  "exclude": [
+   "M25.561"
+  ],
+  "flags": []
+ },
+ "note-h7": {
+  "include": [
+   "J06.9"
+  ],
+  "exclude": [
+   "E11.65"
+  ],
+  "flags": []
+ }
+}

@@ -1,0 +1,5 @@
+Patient: PT-1101 (synthetic). Visit: follow-up.
+S: 54-year-old with high blood pressure on lisinopril. Father had a heart attack at age 60. Patient denies chest pain, shortness of breath, palpitations.
+O: BP 146/92. HR 72. Heart regular.
+A: Essential hypertension, above goal.
+P: Increase lisinopril. Recheck in 4 weeks.

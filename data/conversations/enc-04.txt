@@ -1,0 +1,14 @@
+Doctor: Good afternoon, Mr. Kim. What happened?
+Patient: I hurt my lower back lifting boxes two days ago. It's a dull ache, worse when I bend.
+Doctor: Any weakness or numbness in your legs?
+Patient: No, nothing like that.
+Doctor: Any problems with your bladder or bowels?
+Patient: No problems there.
+Doctor: Have you taken anything for the pain?
+Patient: Ibuprofen, four hundred milligrams, a couple times a day. It helps a little.
+Doctor: Any allergies or stomach problems with ibuprofen?
+Patient: No allergies, and my stomach is fine.
+Doctor: On exam you have tenderness in the muscles beside the spine, but your strength and reflexes are normal. This looks like a mechanical low back strain.
+Patient: Do I need an X-ray?
+Doctor: Not at this point. Keep taking ibuprofen with food, use heat, and stay gently active instead of resting in bed. If it isn't better in two weeks, come back.
+Patient: Sounds good.

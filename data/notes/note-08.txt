@@ -1,0 +1,5 @@
+Patient: PT-1008 (synthetic). Visit: follow-up.
+S: 37-year-old with low mood and loss of interest for 3 months. No thoughts of self-harm.
+O: Flat affect. Cooperative.
+A: Major depressive disorder, single episode, unspecified.
+P: Start sertraline. Therapy referral. Follow up in 4 weeks.

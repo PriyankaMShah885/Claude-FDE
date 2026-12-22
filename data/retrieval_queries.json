@@ -1,0 +1,338 @@
+[
+ {
+  "id": "rq-01",
+  "category": "paraphrase",
+  "query": "my chest feels tight and sore",
+  "expected": [
+   "R07.9"
+  ]
+ },
+ {
+  "id": "rq-02",
+  "category": "paraphrase",
+  "query": "pain when I pee and going often",
+  "expected": [
+   "N39.0"
+  ]
+ },
+ {
+  "id": "rq-03",
+  "category": "paraphrase",
+  "query": "sugar problem, no complications",
+  "expected": [
+   "E11.9"
+  ]
+ },
+ {
+  "id": "rq-04",
+  "category": "paraphrase",
+  "query": "my heart beats irregularly",
+  "expected": [
+   "I48.91"
+  ]
+ },
+ {
+  "id": "rq-05",
+  "category": "paraphrase",
+  "query": "throwing up and feeling sick to my stomach",
+  "expected": [
+   "R11.2"
+  ]
+ },
+ {
+  "id": "rq-06",
+  "category": "paraphrase",
+  "query": "burning in my chest after eating",
+  "expected": [
+   "K21.9"
+  ]
+ },
+ {
+  "id": "rq-07",
+  "category": "paraphrase",
+  "query": "pink itchy eyes",
+  "expected": [
+   "H10.9"
+  ]
+ },
+ {
+  "id": "rq-08",
+  "category": "paraphrase",
+  "query": "always tired and pale, low iron blood",
+  "expected": [
+   "D64.9"
+  ]
+ },
+ {
+  "id": "rq-09",
+  "category": "paraphrase",
+  "query": "twisted my ankle yesterday",
+  "expected": [
+   "S93.401A"
+  ]
+ },
+ {
+  "id": "rq-10",
+  "category": "paraphrase",
+  "query": "brittle bones in older woman",
+  "expected": [
+   "M81.0"
+  ]
+ },
+ {
+  "id": "rq-11",
+  "category": "paraphrase",
+  "query": "pounding one-sided headache with light sensitivity",
+  "expected": [
+   "G43.909"
+  ]
+ },
+ {
+  "id": "rq-12",
+  "category": "paraphrase",
+  "query": "can't stop worrying about everything",
+  "expected": [
+   "F41.1"
+  ]
+ },
+ {
+  "id": "rq-13",
+  "category": "exact_code",
+  "query": "E11.9",
+  "expected": [
+   "E11.9"
+  ]
+ },
+ {
+  "id": "rq-14",
+  "category": "exact_code",
+  "query": "J45.909",
+  "expected": [
+   "J45.909"
+  ]
+ },
+ {
+  "id": "rq-15",
+  "category": "exact_code",
+  "query": "N39.0",
+  "expected": [
+   "N39.0"
+  ]
+ },
+ {
+  "id": "rq-16",
+  "category": "exact_code",
+  "query": "I10",
+  "expected": [
+   "I10"
+  ]
+ },
+ {
+  "id": "rq-17",
+  "category": "exact_code",
+  "query": "Z23",
+  "expected": [
+   "Z23"
+  ]
+ },
+ {
+  "id": "rq-18",
+  "category": "exact_code",
+  "query": "M54.50",
+  "expected": [
+   "M54.50"
+  ]
+ },
+ {
+  "id": "rq-19",
+  "category": "exact_code",
+  "query": "G47.33",
+  "expected": [
+   "G47.33"
+  ]
+ },
+ {
+  "id": "rq-20",
+  "category": "exact_code",
+  "query": "R07.9",
+  "expected": [
+   "R07.9"
+  ]
+ },
+ {
+  "id": "rq-21",
+  "category": "abbreviation",
+  "query": "HTN",
+  "expected": [
+   "I10"
+  ]
+ },
+ {
+  "id": "rq-22",
+  "category": "abbreviation",
+  "query": "T2DM",
+  "expected": [
+   "E11.9"
+  ]
+ },
+ {
+  "id": "rq-23",
+  "category": "abbreviation",
+  "query": "COPD",
+  "expected": [
+   "J44.9"
+  ]
+ },
+ {
+  "id": "rq-24",
+  "category": "abbreviation",
+  "query": "GERD",
+  "expected": [
+   "K21.9"
+  ]
+ },
+ {
+  "id": "rq-25",
+  "category": "abbreviation",
+  "query": "UTI",
+  "expected": [
+   "N39.0"
+  ]
+ },
+ {
+  "id": "rq-26",
+  "category": "abbreviation",
+  "query": "CKD stage 3",
+  "expected": [
+   "N18.30"
+  ]
+ },
+ {
+  "id": "rq-27",
+  "category": "abbreviation",
+  "query": "BPH with LUTS",
+  "expected": [
+   "N40.1"
+  ]
+ },
+ {
+  "id": "rq-28",
+  "category": "abbreviation",
+  "query": "OSA",
+  "expected": [
+   "G47.33"
+  ]
+ },
+ {
+  "id": "rq-29",
+  "category": "abbreviation",
+  "query": "URI",
+  "expected": [
+   "J06.9"
+  ]
+ },
+ {
+  "id": "rq-30",
+  "category": "abbreviation",
+  "query": "CAD",
+  "expected": [
+   "I25.10"
+  ]
+ },
+ {
+  "id": "rq-31",
+  "category": "abbreviation",
+  "query": "AFib",
+  "expected": [
+   "I48.91"
+  ]
+ },
+ {
+  "id": "rq-32",
+  "category": "abbreviation",
+  "query": "CHF",
+  "expected": [
+   "I50.9"
+  ]
+ },
+ {
+  "id": "rq-33",
+  "category": "abbreviation",
+  "query": "HLD",
+  "expected": [
+   "E78.5"
+  ]
+ },
+ {
+  "id": "rq-34",
+  "category": "abbreviation",
+  "query": "OA knee",
+  "expected": [
+   "M17.9"
+  ]
+ },
+ {
+  "id": "rq-35",
+  "category": "specific",
+  "query": "diabetes with high blood sugar",
+  "expected": [
+   "E11.65"
+  ]
+ },
+ {
+  "id": "rq-36",
+  "category": "specific",
+  "query": "enlarged prostate with urinary symptoms",
+  "expected": [
+   "N40.1"
+  ]
+ },
+ {
+  "id": "rq-37",
+  "category": "specific",
+  "query": "enlarged prostate, no urinary symptoms",
+  "expected": [
+   "N40.0"
+  ]
+ },
+ {
+  "id": "rq-38",
+  "category": "specific",
+  "query": "former smoker, quit years ago",
+  "expected": [
+   "Z87.891"
+  ]
+ },
+ {
+  "id": "rq-39",
+  "category": "specific",
+  "query": "currently smokes cigarettes",
+  "expected": [
+   "F17.210"
+  ]
+ },
+ {
+  "id": "rq-40",
+  "category": "specific",
+  "query": "on insulin long term",
+  "expected": [
+   "Z79.4"
+  ]
+ },
+ {
+  "id": "rq-41",
+  "category": "specific",
+  "query": "flu shot given",
+  "expected": [
+   "Z23"
+  ]
+ },
+ {
+  "id": "rq-42",
+  "category": "specific",
+  "query": "blood pressure reading high but no hypertension diagnosis",
+  "expected": [
+   "R03.0"
+  ]
+ }
+]

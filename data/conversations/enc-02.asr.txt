@@ -1,0 +1,13 @@
+doctor hi miss brooks whats going on today
+patient ive had burning when i pee for two days and i have to go all the time
+doctor any fever or pain in your back or sides
+patient no fever and my back is fine
+doctor any blood in the urine or nausea
+patient no blood a little pelvic pressure but no nausea
+doctor are you taking any medicines and do you have any allergies
+patient just a birth control pill no allergies
+doctor your temperature is ninety eight point four blood pressure one eighteen over seventy six your belly is soft with mild tenderness above the pubic bone and no tenderness in the flanks your urine test shows white blood cells and night rights
+patient so its an infection
+doctor yes it looks like a urinary tract infection ill prescribe nitro for ant oin one hundred milligrams twice a day for five days drink plenty of fluids
+patient okay when should i worry
+doctor if you get a fever back pain or vomiting come back right away otherwise no follow up is needed

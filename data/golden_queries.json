@@ -1,0 +1,22 @@
+[
+  {"query": "high blood pressure", "expected": ["I10"]},
+  {"query": "type 2 diabetes with no complications", "expected": ["E11.9"]},
+  {"query": "chest pain not otherwise specified", "expected": ["R07.9"]},
+  {"query": "asthma, uncomplicated", "expected": ["J45.909"]},
+  {"query": "heartburn and acid reflux", "expected": ["K21.9"]},
+  {"query": "burning when urinating, bladder infection", "expected": ["N39.0"]},
+  {"query": "lower back pain", "expected": ["M54.50"]},
+  {"query": "feeling sad and hopeless, depression", "expected": ["F32.9"]},
+  {"query": "worried all the time, anxiety", "expected": ["F41.1"]},
+  {"query": "irregular heartbeat", "expected": ["I48.91"]},
+  {"query": "pain in the right knee", "expected": ["M25.561"]},
+  {"query": "sore throat", "expected": ["J02.9"]},
+  {"query": "high cholesterol", "expected": ["E78.5"]},
+  {"query": "short of breath", "expected": ["R06.02"]},
+  {"query": "kidney disease stage 3", "expected": ["N18.30"]},
+  {"query": "emphysema, chronic lung disease", "expected": ["J44.9"]},
+  {"query": "sleep apnea", "expected": ["G47.33"]},
+  {"query": "runny nose from seasonal allergies", "expected": ["J30.9"]},
+  {"query": "fainting spell", "expected": ["R55"]},
+  {"query": "annual physical exam, nothing abnormal", "expected": ["Z00.00"]}
+]

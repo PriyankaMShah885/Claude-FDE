@@ -1,0 +1,5 @@
+Patient: PT-1003 (synthetic). Visit: acute.
+S: 24-year-old with sore throat for 3 days. No cough. Denies fever.
+O: Throat red, no exudate. Rapid strep negative.
+A: Acute pharyngitis, likely viral.
+P: Fluids, rest, throat lozenges. Return if worse.

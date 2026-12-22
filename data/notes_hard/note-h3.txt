@@ -1,0 +1,5 @@
+Patient: PT-1103 (synthetic). Visit: chronic care.
+S: 63-year-old with type 2 diabetes. Blood sugars running high at home. Uses insulin glargine every night and metformin.
+O: A1c 10.2. Glucose 285.
+A: Type 2 diabetes with hyperglycemia. Long-term insulin use.
+P: Increase insulin dose. Diabetes education. Recheck A1c in 3 months.

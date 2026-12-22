@@ -1,0 +1,5 @@
+Patient: PT-1102 (synthetic). Visit: acute.
+S: 29-year-old with cough for 5 days and mild fever. No shortness of breath.
+O: Temp 100.4 F. Lungs: few scattered crackles. Chest X-ray ordered, result pending.
+A: Cough and fever. Possible pneumonia, rule out.
+P: Await X-ray. Supportive care. Call with results.

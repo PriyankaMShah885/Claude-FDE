@@ -1,0 +1,5 @@
+Patient: PT-1005 (synthetic). Visit: follow-up.
+S: 19-year-old with asthma, well controlled on inhaled steroid. Denies wheeze at rest, night symptoms or ER visits.
+O: Lungs clear. Peak flow normal.
+A: Asthma, uncomplicated.
+P: Continue inhaler. Review technique.

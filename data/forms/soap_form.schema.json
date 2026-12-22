@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ClinicianSoapForm",
+  "description": "Synthetic training form filled from a doctor-patient conversation. Every value must come from the conversation. Use null or an empty list when something was not said.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["chiefComplaint","historyOfPresentIllness","medications","allergies","symptomsPresent","symptomsDenied","vitals","examFindings","assessment","plan","followUp"],
+  "properties": {
+    "chiefComplaint": {"type": "string"},
+    "historyOfPresentIllness": {"type": "string"},
+    "medications": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["name","dose","frequency","status"], "properties": {"name": {"type": "string"}, "dose": {"type": ["string","null"]}, "frequency": {"type": ["string","null"]}, "status": {"type": "string", "enum": ["current","started","changed","stopped"]}}}},
+    "allergies": {"type": "array", "items": {"type": "string"}},
+    "symptomsPresent": {"type": "array", "items": {"type": "string"}},
+    "symptomsDenied": {"type": "array", "items": {"type": "string"}},
+    "vitals": {"type": "object", "additionalProperties": false, "required": ["bloodPressure","heartRate","temperature","oxygenSaturation"], "properties": {"bloodPressure": {"type": ["string","null"]}, "heartRate": {"type": ["string","null"]}, "temperature": {"type": ["string","null"]}, "oxygenSaturation": {"type": ["string","null"]}}},
+    "examFindings": {"type": "array", "items": {"type": "string"}},
+    "assessment": {"type": "array", "items": {"type": "string"}},
+    "plan": {"type": "array", "items": {"type": "string"}},
+    "followUp": {"type": ["string","null"]}
+  }
+}

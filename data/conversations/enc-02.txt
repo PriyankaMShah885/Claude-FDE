@@ -1,0 +1,13 @@
+Doctor: Hi Ms. Brooks, what's going on today?
+Patient: I've had burning when I pee for two days, and I have to go all the time.
+Doctor: Any fever or pain in your back or sides?
+Patient: No fever, and my back is fine.
+Doctor: Any blood in the urine, or nausea?
+Patient: No blood. A little pelvic pressure, but no nausea.
+Doctor: Are you taking any medicines, and do you have any allergies?
+Patient: Just a birth control pill. No allergies.
+Doctor: Your temperature is ninety-eight point four, blood pressure one eighteen over seventy-six. Your belly is soft, with mild tenderness above the pubic bone, and no tenderness in the flanks. Your urine test shows white blood cells and nitrites.
+Patient: So it's an infection?
+Doctor: Yes, it looks like a urinary tract infection. I'll prescribe nitrofurantoin, one hundred milligrams twice a day for five days. Drink plenty of fluids.
+Patient: Okay. When should I worry?
+Doctor: If you get a fever, back pain or vomiting, come back right away. Otherwise no follow-up is needed.

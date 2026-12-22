@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CodeSuggestions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["suggestions","missingDocumentation"],
+  "properties": {
+    "suggestions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code","description","evidence","confidence"],
+        "properties": {
+          "code": {"type": "string", "description": "ICD-10-CM code, chosen ONLY from the candidate list provided"},
+          "description": {"type": "string"},
+          "evidence": {"type": "string", "description": "Short quote copied from the note that supports the code"},
+          "confidence": {"type": "string", "enum": ["high","medium","low"]}
+        }
+      }
+    },
+    "missingDocumentation": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Things the clinician should add to the note so a code can be chosen safely"
+    }
+  }
+}

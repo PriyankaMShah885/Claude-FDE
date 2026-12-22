@@ -1,0 +1,5 @@
+Patient: PT-1006 (synthetic). Visit: acute.
+S: 33-year-old woman with burning on urination and frequency for 2 days. No fever, no flank pain.
+O: Urinalysis positive for leukocytes and nitrites.
+A: Urinary tract infection.
+P: Nitrofurantoin for 5 days. Increase fluids.

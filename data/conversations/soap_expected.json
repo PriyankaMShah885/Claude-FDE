@@ -1,0 +1,131 @@
+{
+ "enc-01": {
+  "medications": [
+   "lisinopril"
+  ],
+  "allergies": [
+   "penicillin"
+  ],
+  "symptomsDenied": [
+   "chest pain",
+   "headache",
+   "vision"
+  ],
+  "vitals": {
+   "bloodPressure": "152/94",
+   "heartRate": "76"
+  },
+  "assessment": [
+   "hypertension"
+  ],
+  "plan": [
+   "lisinopril",
+   "salt"
+  ],
+  "followUp": "4 weeks"
+ },
+ "enc-02": {
+  "medications": [
+   "birth control",
+   "nitrofurantoin"
+  ],
+  "allergies": [],
+  "symptomsPresent": [
+   "burning",
+   "frequency"
+  ],
+  "symptomsDenied": [
+   "fever",
+   "back pain",
+   "blood"
+  ],
+  "vitals": {
+   "bloodPressure": "118/76",
+   "temperature": "98.4"
+  },
+  "assessment": [
+   "urinary tract infection"
+  ],
+  "plan": [
+   "nitrofurantoin",
+   "fluids"
+  ],
+  "followUp": null
+ },
+ "enc-03": {
+  "medications": [
+   "inhaled steroid",
+   "rescue inhaler"
+  ],
+  "allergies": [],
+  "symptomsDenied": [
+   "wheez",
+   "night",
+   "emergency"
+  ],
+  "vitals": {
+   "oxygenSaturation": "99"
+  },
+  "assessment": [
+   "asthma"
+  ],
+  "plan": [
+   "continue",
+   "inhaler"
+  ],
+  "followUp": "6 months"
+ },
+ "enc-04": {
+  "medications": [
+   "ibuprofen"
+  ],
+  "allergies": [],
+  "symptomsPresent": [
+   "back pain"
+  ],
+  "symptomsDenied": [
+   "weakness",
+   "numbness",
+   "bladder",
+   "bowel"
+  ],
+  "assessment": [
+   "low back"
+  ],
+  "plan": [
+   "ibuprofen",
+   "heat",
+   "active"
+  ],
+  "followUp": "2 weeks"
+ },
+ "enc-05": {
+  "medications": [
+   "metformin",
+   "lisinopril",
+   "atorvastatin"
+  ],
+  "allergies": [
+   "sulfa"
+  ],
+  "symptomsDenied": [
+   "numbness",
+   "sores",
+   "vision",
+   "thirst"
+  ],
+  "vitals": {
+   "bloodPressure": "138/86"
+  },
+  "assessment": [
+   "diabetes",
+   "cholesterol"
+  ],
+  "plan": [
+   "atorvastatin",
+   "dietitian"
+  ],
+  "followUp": "3 months"
+ },
+ "_note": "Case-insensitive 'must contain' fragments checked against the generated form. Used by the Lab 4 evaluation. The same expectations apply to the .asr.txt variants of enc-02 and enc-05."
+}

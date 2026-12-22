@@ -1,0 +1,16 @@
+Doctor: Good morning, Mr. Alvarez. What brings you in today?
+Patient: Morning, doctor. It's my blood pressure follow-up. My readings at home have been high, mostly around one fifty over ninety.
+Doctor: Are you still taking the lisinopril?
+Patient: Yes, ten milligrams every morning. I haven't missed any doses.
+Doctor: Any chest pain, headaches or changes in your vision?
+Patient: No chest pain, no headaches, and my vision is fine.
+Doctor: Any swelling in your legs or a dry cough from the medicine?
+Patient: No swelling. No cough either.
+Doctor: Do you have any allergies to medicines?
+Patient: Penicillin gives me a rash.
+Doctor: Okay. Your blood pressure today is one fifty-two over ninety-four, heart rate seventy-six. Your heart sounds regular and your lungs are clear.
+Patient: So it's still too high?
+Doctor: Yes, it's above goal. I'd like to increase the lisinopril to twenty milligrams daily. Please cut back on salt as well.
+Patient: Okay, I can do that.
+Doctor: Let's recheck your blood pressure in four weeks. Call me sooner if you get chest pain or a bad headache.
+Patient: Will do. Thank you.

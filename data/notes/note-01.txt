@@ -1,0 +1,5 @@
+Patient: PT-1001 (synthetic). Visit: follow-up.
+S: 58-year-old with elevated blood pressure readings at home. Takes lisinopril. Denies chest pain, headache, vision change.
+O: BP 152/94, HR 76. Heart regular. Lungs clear.
+A: Essential hypertension, not at goal.
+P: Increase lisinopril. Recheck BP in 4 weeks. Low-sodium diet.

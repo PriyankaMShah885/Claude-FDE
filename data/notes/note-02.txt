@@ -1,0 +1,5 @@
+Patient: PT-1002 (synthetic). Visit: chronic care.
+S: 61-year-old with type 2 diabetes, hypertension and high cholesterol. No foot ulcers, no vision problems, no kidney problems known.
+O: BP 138/86. A1c 7.4. LDL 142.
+A: Type 2 diabetes without complications. Hypertension. Hyperlipidemia.
+P: Continue metformin and lisinopril. Start atorvastatin. Diet counseling.

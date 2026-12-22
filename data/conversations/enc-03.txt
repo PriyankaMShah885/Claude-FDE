@@ -1,0 +1,13 @@
+Doctor: Hello Jamal. How has your asthma been?
+Patient: Pretty good. I use my inhaled steroid twice a day, and the rescue inhaler maybe once a month.
+Doctor: Any wheezing at night or when you're resting?
+Patient: No. No night symptoms.
+Doctor: Any emergency room visits or urgent care since the last visit?
+Patient: None.
+Doctor: Any allergies to medicines?
+Patient: No allergies.
+Doctor: Your lungs are clear and your oxygen level is ninety-nine percent. Peak flow is in the normal range for you.
+Patient: That's good, right?
+Doctor: It is. Your asthma is well controlled. Let's continue the same inhaler, and let me watch your technique for a moment. Breathe out fully, then inhale slowly. That's right.
+Patient: Okay.
+Doctor: Come back in six months, sooner if you start wheezing or using the rescue inhaler more.

@@ -1,0 +1,18 @@
+{
+ "default": {
+  "Doctor": "en-US-AndrewNeural",
+  "Patient": "en-US-AvaNeural"
+ },
+ "overrides": {
+  "enc-01": {
+   "Patient": "en-US-BrianNeural"
+  },
+  "enc-03": {
+   "Patient": "en-US-GuyNeural"
+  },
+  "enc-04": {
+   "Patient": "en-US-DavisNeural"
+  }
+ },
+ "note": "Neural voice names for Azure AI Speech text to speech. If a voice name is rejected, ask Claude Code to list available voices for the region."
+}

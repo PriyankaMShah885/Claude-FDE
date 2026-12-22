@@ -1,0 +1,5 @@
+Patient: PT-1011 (synthetic). Visit: follow-up.
+S: 68-year-old with chronic knee pain, worse on stairs.
+O: Crepitus on both knees. X-ray shows joint space narrowing.
+A: Osteoarthritis of the knee.
+P: Physical therapy, weight management, acetaminophen as needed.

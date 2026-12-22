@@ -1,0 +1,5 @@
+Patient: PT-1012 (synthetic). Visit: chronic care.
+S: 66-year-old with chronic lung disease, stable. Quit smoking 5 years ago. No recent exacerbation.
+O: Reduced breath sounds, no wheeze. Oxygen saturation 94 percent.
+A: COPD, stable. Former smoker.
+P: Continue tiotropium. Annual vaccines.

@@ -1,0 +1,5 @@
+Patient: PT-1010 (synthetic). Visit: follow-up.
+S: 48-year-old with heartburn after meals, worse lying down. No difficulty swallowing, no weight loss.
+O: Abdomen soft, non-tender.
+A: Gastro-esophageal reflux disease without esophagitis.
+P: Omeprazole, avoid late meals, elevate head of bed.

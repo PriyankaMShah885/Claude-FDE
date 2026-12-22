@@ -1,0 +1,5 @@
+Patient: PT-1007 (synthetic). Visit: annual exam.
+S: 40-year-old, no complaints.
+O: Vitals normal. Exam normal. Labs pending.
+A: Annual adult physical, no abnormal findings.
+P: Influenza vaccine given today. Return in 1 year.

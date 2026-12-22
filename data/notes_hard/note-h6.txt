@@ -1,0 +1,5 @@
+Patient: PT-1106 (synthetic). Visit: acute.
+S: 27-year-old who rolled right ankle playing soccer today. Pain and swelling. Able to walk with pain.
+O: Swelling and tenderness over right lateral ankle. X-ray: no fracture.
+A: Right ankle sprain, initial visit.
+P: Rest, ice, compression, elevation. Brace. Follow up if not improving.

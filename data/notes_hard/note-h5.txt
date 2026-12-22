@@ -1,0 +1,5 @@
+Patient: PT-1105 (synthetic). Visit: acute.
+S: 41-year-old with cough for 2 weeks. Smokes one pack of cigarettes a day for 20 years. Interested in quitting.
+O: Lungs clear. SpO2 98 percent.
+A: Cough, unspecified. Nicotine dependence, cigarettes.
+P: Chest X-ray. Smoking cessation counseling provided. Return in 2 weeks.

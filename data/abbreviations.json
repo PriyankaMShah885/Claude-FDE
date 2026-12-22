@@ -1,0 +1,24 @@
+{
+ "_note": "Teaching example only. A real abbreviation list must come from a clinical source, not from your test queries.",
+ "abbreviations": {
+  "HTN": "hypertension, high blood pressure",
+  "T2DM": "type 2 diabetes mellitus",
+  "COPD": "chronic obstructive pulmonary disease",
+  "GERD": "gastro-esophageal reflux disease",
+  "UTI": "urinary tract infection",
+  "CKD": "chronic kidney disease",
+  "BPH": "benign prostatic hyperplasia",
+  "LUTS": "lower urinary tract symptoms",
+  "OSA": "obstructive sleep apnea",
+  "URI": "acute upper respiratory infection",
+  "CAD": "atherosclerotic heart disease of native coronary artery",
+  "AFib": "atrial fibrillation",
+  "CHF": "heart failure",
+  "HLD": "hyperlipidemia",
+  "OA": "osteoarthritis",
+  "MDD": "major depressive disorder",
+  "GAD": "generalized anxiety disorder",
+  "LBP": "low back pain",
+  "SOB": "shortness of breath"
+ }
+}

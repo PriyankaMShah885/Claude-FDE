@@ -1,0 +1,5 @@
+Patient: PT-1004 (synthetic). Visit: acute.
+S: 45-year-old with low back pain after lifting boxes two days ago. No leg weakness, no numbness, no bladder or bowel changes.
+O: Paraspinal tenderness, normal strength and reflexes.
+A: Low back pain, mechanical.
+P: NSAIDs, heat, gentle activity. Follow up in 2 weeks if not improved.
