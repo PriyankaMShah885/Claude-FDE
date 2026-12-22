@@ -20,6 +20,12 @@ Every lab in this course runs against the same set of services, set up the way a
 
 > **Good news:** you do **not** create anything in the Azure portal or in Azure AI Foundry, and you do **not** need to sign in to either of them. Everything is already set up for you. Your instructor will give you a short **guided tour** of the portals on screen, and then you do all of your real work in **VS Code**.
 
+### Architecture at a glance
+
+![Lab 0 architecture: your laptop signs in through Microsoft Entra ID and calls the Azure services using a token](docs/diagrams/lab-0-architecture.svg)
+
+Read it left to right: your laptop signs in (1), gets a short-lived token (2), and your code calls the services with that token (3). Roles decide what you may call. Nothing in the picture needs a key.
+
 ## 2. Learning objectives
 
 By the end of this lab you can:
@@ -288,6 +294,8 @@ How to restore, build, run the API, run tests with dotnet test, and start the Re
 ## Part 6: Run the smoke test (the proof it all works) (a few minutes)
 
 A **smoke test** is a tiny check that proves the main wires are connected before you build on them. You will have Claude Code write it, and then you will run it.
+
+![Lab 0 smoke test: four checks and the output lines they produce](docs/diagrams/lab-0-smoke-test-flow.svg)
 
 ### 6.1 Ask Claude Code to write the test
 

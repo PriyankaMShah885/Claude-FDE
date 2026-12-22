@@ -23,6 +23,12 @@ You will build the whole path, then **measure** how good it is. That measuring h
 
 > **Reminder:** everything here uses **synthetic or public data only**. No real patient data, ever.
 
+### Architecture at a glance
+
+![Lab 1 architecture: ingest once, search on every request, measure with golden queries](docs/diagrams/lab-1-architecture.svg)
+
+Path **A** runs once. Path **B** runs on every search. Path **C** measures the result. All three use the same embeddings model and your own database schema.
+
 ## 2. Learning objectives
 
 By the end you can:
@@ -189,6 +195,10 @@ dotnet build
 ```
 
 It should end with `Build succeeded`.
+
+What happens on one request:
+
+![Lab 1 search request sequence: validate, get token, embed the query, query pgvector, return JSON](docs/diagrams/lab-1-search-sequence.svg)
 
 ### 4.2 Run and call it
 
