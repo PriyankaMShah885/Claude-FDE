@@ -30,6 +30,10 @@ Three principles for this lab:
 
 > **Reminder:** all conversations are invented. Never record or paste a real patient conversation. Even with synthetic data, **do not log transcripts**; practise the habit.
 
+### Architecture at a glance
+
+![Lab 4 architecture: script, text to speech, transcription, SOAP extraction, human review, tests](docs/diagrams/lab-4-architecture.svg)
+
 ## 2. Learning objectives
 
 By the end you can:
@@ -258,6 +262,8 @@ Open `out/soap-report.md`.
 | Contradictions (must be 0) | |
 | Coverage on `enc-02.asr` | |
 | Coverage on `enc-05.asr` | |
+
+![A misheard medicine name: copy, silently fix, or flag for review](docs/diagrams/lab-4-flag-dont-guess.svg)
 
 ### 5.3 Think about the noisy transcripts
 

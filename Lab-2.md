@@ -32,6 +32,12 @@ You will build each mode and **measure them all on the same 42 queries**. The po
 
 > **Reminder:** synthetic or public data only. No keys, tokens or passwords in any file.
 
+### Architecture at a glance
+
+![Lab 2 architecture: one endpoint, six retrieval modes, Postgres and Azure AI Search](docs/diagrams/lab-2-architecture.svg)
+
+The `mode` parameter picks the path. Purple modes run in PostgreSQL. Green modes run in Azure AI Search. The test project sends the same 42 queries through every mode.
+
 ## 2. Learning objectives
 
 By the end you can:
@@ -182,6 +188,8 @@ RRF score of a code = sum over the lists of 1 / (60 + rank in that list)
 ```
 
 A code ranked high in **both** lists floats to the top. 60 is a common constant.
+
+![RRF worked example: two ranked lists fused into one](docs/diagrams/lab-2-rrf-worked-example.svg)
 
 ### 3.1 Implement it
 

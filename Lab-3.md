@@ -29,6 +29,10 @@ The assistant **suggests**. A human coder **decides**. Nothing here is automatic
 
 > **Reminder:** all notes are invented. No real patient data, ever. Never paste a real note into any tool.
 
+### Architecture at a glance
+
+![Lab 3 architecture: candidate retrieval, Semantic Kernel call, verification in code, tests](docs/diagrams/lab-3-architecture.svg)
+
 ## 2. Learning objectives
 
 By the end you can:
@@ -262,6 +266,8 @@ An important detail: **"missed a code because it was not in the candidates"** is
 Write down: **my most common failure type is** ________________________.
 
 ---
+
+![Prompt improvement loop: run, read, group failures, change one thing, compare](docs/diagrams/lab-3-prompt-improvement-loop.svg)
 
 ## Part 6: Prompt v2, one change at a time (10 minutes)
 

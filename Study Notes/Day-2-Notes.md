@@ -103,6 +103,8 @@ RRF score(document) = sum over retrievers of  1 / (k + rank in that retriever)
 
 > **Result:** hybrid search is the **default production baseline** for text retrieval.
 
+![RRF worked example](diagrams/lab-2-rrf-worked-example.svg)
+
 ### 2.4 Keyword search inside PostgreSQL (what Lab 2 uses)
 
 PostgreSQL has built-in **full-text search**:
@@ -252,6 +254,8 @@ You added a `mode` parameter to `/api/search` and measured each mode on **42 que
 
 Modes: `vector`, `keyword`, `hybrid` (Postgres + RRF), `azure-vector`, `azure-hybrid`, `azure-semantic`.
 
+![Lab 2 architecture](diagrams/lab-2-architecture.svg)
+
 ### 5.5 The metrics: hit@k and MRR
 
 - **hit@1 / hit@3**: share of queries where the right code is first / in the top three (from Day 1).
@@ -358,6 +362,8 @@ A schema guarantees the **shape**, not the **truth**. The model can still put a 
 
 ## 8. Lab 3 recap
 
+![Lab 3 architecture](diagrams/lab-3-architecture.svg)
+
 ### 8.1 What you built (UC3: coding copilot)
 
 ```
@@ -392,6 +398,8 @@ Recall = 2/3 = 0.67. Precision = 2/3 = 0.67. If `R05.9` was on the *exclude* lis
 | "Type 2 diabetes with hyperglycemia, on insulin" | A more specific code applies, **plus** the long-term insulin use code |
 
 (These are teaching simplifications. Real coding follows the official guidelines and a certified coder.)
+
+![Prompt improvement loop](diagrams/lab-3-prompt-improvement-loop.svg)
 
 ### 8.4 Prompt engineering rules you practised
 
@@ -637,6 +645,8 @@ Transcript: `take met for men twice a day` (7 words)
 
 > **Why the QA angle matters:** WER on **drug names** matters far more than WER on filler words. A transcript with 95% overall accuracy that gets `metformin` wrong is **not** safe.
 
+![Misheard medicine name](diagrams/lab-4-flag-dont-guess.svg)
+
 ### 14.4 Flag, don't guess
 
 When a transcript has an unclear medicine name ("nitro for ant oin"), there are two bad options and one good one:
@@ -652,6 +662,8 @@ That is why Lab 4's prompt v2 adds a `needsReview` list.
 ---
 
 ## 15. Lab 4 recap
+
+![Lab 4 architecture](diagrams/lab-4-architecture.svg)
 
 ### 15.1 What you built
 

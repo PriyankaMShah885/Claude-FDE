@@ -217,6 +217,8 @@ The client runs on **AWS today** and plans to move to **Azure**. Our labs use Az
 
 ## 7. Lab 0 recap
 
+![Lab 0 architecture](diagrams/lab-0-architecture.svg)
+
 ### 7.1 What the instructor showed
 
 Your instructor toured the **landing zone**: the set of Azure resources prepared for you. You did not create anything.
@@ -501,6 +503,8 @@ Consequences: Simple operations; we own tuning; hybrid needs extra work.
 
 **Goal:** embed 61 ICD-10-CM codes, store them in PostgreSQL with pgvector, build a `/api/search` endpoint, and **measure** how good it is.
 
+![Lab 1 architecture](diagrams/lab-1-architecture.svg)
+
 ### 12.1 The path you built
 
 ```
@@ -512,6 +516,8 @@ PostgreSQL (your own schema, e.g. u07)
       ▼
 tests/Lab.Search.Tests:  20 golden queries → hit@1, hit@3
 ```
+
+![Lab 1 search request sequence](diagrams/lab-1-search-sequence.svg)
 
 ### 12.2 Key ideas from the lab
 
